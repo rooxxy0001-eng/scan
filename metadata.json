@@ -1,0 +1,5 @@
+{
+  "name": "NetScan Pro",
+  "description": "A technical dashboard for network reconnaissance, port scanning, and DNS lookups.",
+  "requestFramePermissions": []
+}
